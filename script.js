@@ -1,5 +1,5 @@
 const SUPABASE_URL = 'https://api.hsweb.pics';
-const SUPABASE_ANON = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiIsImlzcyI6InN1cGFiYXNlIiwiaWF0IjoxNjQxNzY5MjAwLCJleHAiOjE3OTk1MzU2MDB9.pei5Gx1wqEkbcDs1CiHFuTWNuVRlcrG5dPmYdrAqDdY';
+const SUPABASE_ANON = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiIsImlzcyI6InN1cGFiYXNlIiwiaWF0IjoxNzk2MTMwNTk4LCJleHAiOjIxMTE0OTA1OTh9.WQEyTukYsG90wEQOeb44ihmjZ5LX82AbuE9PzHEb994';
 const SUPABASE_SCHEMA = 'cuong_trading';
 let supaClient = null;
 function getSupa() {
